@@ -1,0 +1,15 @@
+# Dependencias
+node_modules/
+
+# Build / compilado
+dist/
+
+# Logs y caché
+*.log
+.vite/
+
+# Sistema
+.DS_Store
+
+# Guía interna (no subir al repo)
+GUIA_ENTREVISTA.md
